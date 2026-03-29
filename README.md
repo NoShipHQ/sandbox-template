@@ -1,32 +1,16 @@
-# 🚀 Acme Web App
+# NoShip Sandbox
 
-A demo web application for experimenting with [NoShip](https://noship.dev) code freeze management.
+This is a sandbox repository for testing [NoShip](https://noship.ai) deployment protection and branch rules.
 
-## Quick Start
+## What's included
 
-```bash
-npm install
-npm run dev
-```
+- **Staging deploys** — triggered on every pull request to `main`
+- **Production deploys** — triggered on merge to `main`
 
-## Project Structure
+Both deployments are no-ops that exercise GitHub environment protections.
 
-```
-src/
-├── api/          # Backend API routes
-├── components/   # React components
-├── lib/          # Shared utilities
-└── styles/       # CSS modules
-```
+## Try it out
 
-## Deployment
-
-- **Production**: Deploys from `main` via CI/CD
-- **Staging**: Deploys from `staging` branch
-- **Preview**: Auto-deploys on PR creation
-
-## Team
-
-- Frontend: React + TypeScript
-- Backend: Node.js + Express
-- Infrastructure: Vercel + PlanetScale
+1. Create a branch and open a pull request
+2. Watch the staging deployment run
+3. Merge the PR and watch the production deployment run
